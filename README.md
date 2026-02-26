@@ -13,7 +13,7 @@ Experienced across **MNCs, startups, and global delivery environments** includin
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vivek-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivek120891/)
 [![Upwork](https://img.shields.io/badge/Upwork-Hire%20Me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~014200b37321558512)
-[![Profile Views](https://komarev.com/ghpvc/?username=vivek120891&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)](https://github.com/vivek120891)
+[![Profile Views](https://komarev.com/ghpvc/?username=vivek120891&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS)](https://github.com/vivekanandtech)
 
 </div>
 
