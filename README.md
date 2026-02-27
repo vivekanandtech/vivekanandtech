@@ -1,7 +1,9 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vivek%20%7C%20Project%20Manager%20%26%20Tech%20Leader&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=12%2B%20Years%20%7C%20AI%20%7C%20Automation%20%7C%20Cloud%20%7C%20Delivery&descAlignY=58&descSize=16&animation=fadeIn" />
+<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Vivek%20%7C%20Project%20Manager%20%26%20Tech%20Leader&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=12%2B%20Years%20%7C%20AI%20%7C%20Automation%20%7C%20Cloud%20%7C%20Delivery&descAlignY=58&descSize=16&animation=fadeIn" /> -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000428,50:004e92,100:000428&height=220&section=header&text=Vivek%20Malakar&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=AI%20%7C%20LLMs%20%7C%20DevOps%20%7C%20Cloud%20Solutions%20%7C%20System%20Architecture&descAlignY=62&descSize=16&animation=fadeIn" />
 
 <br/>
 
